@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "common"
+version = "0.1.0"
+description = "Shared models and enums for CartIQ microservices"
+authors = ["Chetanand Meher <chetanandmeher1282004@gmail.com>"]
+package-mode = true
+
+[tool.poetry.dependencies]
+python = ">=3.11,<3.14"
+pydantic = "^2.0.0"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "pytest (>=9.0.3,<10.0.0)",
+    "pytest-cov (>=7.1.0,<8.0.0)"
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
