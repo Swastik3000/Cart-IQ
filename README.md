@@ -209,7 +209,7 @@ Stop the event simulator.
 ### Start everything
 
 ```bash
-git clone https://github.com/chetanandmeher/cart-iq
+git clone https://github.com/Swastik3000/Cart-IQ.git
 cd cart-iq
 docker-compose up --build
 ```
